@@ -72,6 +72,10 @@ export const siteConfig = {
       href: '/compare'
     },
     {
+      label: 'share',
+      href: '/share'
+    },
+    {
       label: 'articles',
       href: '/articles'
     },
@@ -92,6 +96,10 @@ export const siteConfig = {
     {
       label: 'compare_with',
       href: '/compare'
+    },
+    {
+      label: 'share',
+      href: '/share'
     },
     {
       label: 'articles',
