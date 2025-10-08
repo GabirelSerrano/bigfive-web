@@ -68,6 +68,7 @@ el inventario es de<i>Johnson's (2014) IPIP NEO-PI-R de 120 elementos</i>.`,
     home: 'Inicio',
     result: 'Resultado',
     compare: 'Comparar',
+    share: 'Compartir',
     articles: 'Artículos',
     privacy: 'Privacidad',
     about: 'Acerca de',
@@ -214,6 +215,32 @@ el inventario es de<i>Johnson's (2014) IPIP NEO-PI-R de 120 elementos</i>.`,
     shareTwitter: 'Compartir en Twitter',
     copiedLink: 'Enlace copiado',
     shareResults: 'Comparte tus resultados!'
+  },
+  share: {
+    seo: {
+      title: 'Comparte tus resultados del test de personalidad BigFive',
+      description: 'Comparte los resultados de tu test de personalidad con amigos, familia o colegas y compara tus rasgos.'
+    },
+    title: 'Comparte Tus Resultados',
+    description: 'Comparte los resultados de tu test de personalidad e insights con otros',
+    shareResult: 'Comparte Tu Resultado',
+    shareResultDescription: 'Comparte los resultados de tu test de personalidad con amigos y familia para ver cómo te comparas.',
+    shareLink: 'Enlace para Compartir',
+    viewResult: 'Ver Resultado',
+    noResult: 'No Hay Resultado para Compartir',
+    noResultDescription: 'Necesitas hacer el test primero o encontrar un resultado existente para compartir.',
+    takeTest: 'Hacer Test',
+    findResult: 'Encontrar Resultado',
+    shareTest: 'Compartir el Test',
+    shareTestDescription: 'Invita a otros a hacer el test de personalidad Big Five.',
+    testLink: 'Enlace del Test',
+    shareTestTitle: 'Haz el Test de Personalidad Big Five',
+    exportOptions: 'Opciones de Exportación',
+    exportDescription: 'Descarga o exporta tus resultados en diferentes formatos.',
+    exportPDF: 'Exportar como PDF',
+    exportPDFDescription: 'Descarga un reporte PDF de tus resultados',
+    exportJSON: 'Exportar como JSON',
+    exportJSONDescription: 'Descarga datos en formato JSON'
   }
 };
 

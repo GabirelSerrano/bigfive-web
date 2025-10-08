@@ -2,9 +2,9 @@
   "name": "bigfive-web-next",
   "version": "0.0.1",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H 127.0.0.1 -p 3000",
     "build": "next build",
-    "start": "next start --turbo",
+    "start": "next start -p 3000",
     "lint": "next lint",
     "format": "prettier --check --ignore-path .gitignore .",
     "format:fix": "prettier --write --ignore-path .gitignore ."
@@ -76,5 +76,6 @@
     "eslint-config-prettier": "9.1.0",
     "prettier": "3.2.5",
     "typescript": "5.4.5"
-  }
+  },
+  "packageManager": "pnpm@10.18.1"
 }

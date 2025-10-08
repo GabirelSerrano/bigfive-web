@@ -69,6 +69,7 @@ inventory is from <i>Johnson's (2014) 120-item IPIP NEO-PI-R</i>.`,
     home: 'Home',
     result: 'Result',
     compare: 'Compare',
+    share: 'Share',
     articles: 'Articles',
     privacy: 'Privacy',
     about: 'About',
@@ -215,6 +216,32 @@ inventory is from <i>Johnson's (2014) 120-item IPIP NEO-PI-R</i>.`,
     shareTwitter: 'Share on Twitter',
     copiedLink: 'Copied link',
     shareResults: 'Share your results!'
+  },
+  share: {
+    seo: {
+      title: 'Share your BigFive personality test results',
+      description: 'Share your personality test results with friends, family, or colleagues and compare your traits.'
+    },
+    title: 'Share Your Results',
+    description: 'Share your personality test results and insights with others',
+    shareResult: 'Share Your Result',
+    shareResultDescription: 'Share your personality test results with friends and family to see how you compare.',
+    shareLink: 'Share Link',
+    viewResult: 'View Result',
+    noResult: 'No Result to Share',
+    noResultDescription: 'You need to take the test first or find an existing result to share.',
+    takeTest: 'Take Test',
+    findResult: 'Find Result',
+    shareTest: 'Share the Test',
+    shareTestDescription: 'Invite others to take the Big Five personality test.',
+    testLink: 'Test Link',
+    shareTestTitle: 'Take the Big Five Personality Test',
+    exportOptions: 'Export Options',
+    exportDescription: 'Download or export your results in different formats.',
+    exportPDF: 'Export as PDF',
+    exportPDFDescription: 'Download a PDF report of your results',
+    exportJSON: 'Export as JSON',
+    exportJSONDescription: 'Download raw data in JSON format'
   }
 };
 
